@@ -19,5 +19,15 @@
 * უნიკალური ფუნცქია
 
 # User
+id  |  username
+1   |  Aleksandre
+2   |  krazana
+3   |  Giorgi
+4   |  BaCho
 
 # Post
+-
+
+# Follow
+Follower_use_id  |  target_iuser_id
+3                |  1
